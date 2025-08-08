@@ -1,4 +1,5 @@
 import Header from "./components/Header";
+import Footer from "./components/Footer";
 
 import "./App.css";
 
@@ -20,7 +21,7 @@ function App() {
         <div className="images" />
         <div className="posts" />
       </aside>
-      <footer />
+      <Footer />
     </div>
   );
 }
