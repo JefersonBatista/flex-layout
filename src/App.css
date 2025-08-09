@@ -38,7 +38,7 @@ main {
 
 aside {
   display: flex;
-  flex-direction: line;
+  flex-direction: row;
   gap: 4px;
   width: 100%;
   height: calc((100% - 24px) * 0.2);
